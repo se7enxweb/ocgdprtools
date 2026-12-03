@@ -36,3 +36,5 @@ l'accettazione dell'informativa riprende l'esecuzione del modulo originale
 e registra il timestamp e l'identificativo in ezpreferences
 
 Nell'impostazione ```[RuntimeAcceptance_default]``` sono impostati i valori di default. 
+
+**Official status:** Officially Approved for Exponential 6.
