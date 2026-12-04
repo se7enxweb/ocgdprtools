@@ -2,7 +2,7 @@
 <extension name="ocgdprtools">
     <metadata>
         <name>ocgdprtools</name>
-        <version>1.4.7</version>
+        <version>1.4.8</version>
         <status>approved</status>
         <copyright>Copyright (C) OpencontentCoop; Copyright (C) 2026 7x</copyright>
         <license>see the LICENSE file</license>
